@@ -6,7 +6,8 @@ Here is a short tutorial on how to use Geekometer.
 
 **Why Geekometer ?**
 
-A. _I don't know as well_
+A. _We all know that [GeeksforGeeks](http://www.geeksforgeeks.org) is inevitable when it comes to preparing for tech. interviews .Also the fact, that the site is quite messy and the links are arranged in all the efforts to make it a hard time preparing for the interviews.
+Now Geekometer comes to the rescue. This handy widget lets you ease up the monitoring of your progress._
 
 Lets take a look at the heart of Geekometer, its widget
 
