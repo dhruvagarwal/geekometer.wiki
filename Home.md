@@ -1,21 +1,26 @@
-Welcome to the Geekometer wiki!
----------------------------------
-Here is a short tutorial on how to use Geekometer.
+## Geekometer
 
-##First Things First
+-----------------------------------------------------------------------------------------------------------------------------------
 
-**Why Geekometer ?**
+* **What's Geekometer?**
 
-A. _We all know that [GeeksforGeeks](http://www.geeksforgeeks.org) is inevitable when it comes to preparing for tech. interviews .Also the fact that the site is quite messy and the links being present in bunches make it even harder to prepare from it.
-Now Geekometer comes to the rescue. This handy widget lets you ease up the monitoring of your progress._
+ Geekometer is an add-on to help the user practice questions on Geeksforgeeks more efficiently. Geeksforgeeks, having an excellent question corpus for coding interview preparation, has a huge bunch of question links which might make it difficult for some users to track the topics they have done and prioritize topics. Geekometer helps to keep this track wherein a user can mark topics as "Done", "Prioritize" - based on different color schemes and "Prioritize and mark done"!
 
-Lets take a look at the heart of Geekometer, its widget
+ ----------------------------------------------------------------------------------------------------------------------------------
 
-![Widget](http://i.imgur.com/vk3QHOe.png)
+* **How to use Geekometer?**
 
-It has visibly 3 parts:
-* **Done** - This is the checkbox used to mark a question Done ( or solved ). After checking a question as _Done_ , you will find the particular question has been stroked through.
-* **Slider** - This is the level marker. Slide it Left to Right to mark the level of difficulty of a question i.e, Easy, Medium or Hard. As soon as you set a level , you'll see the slider's color change denoting the color with which the question's link will appear.
-* **REFRESH** - This would seem odd, as in who wants refresh when there is already one in the browser itself. Well, this  becomes quite useful as this only updates the marked (done or leveled) questions with the particular graphics without changing the state of the page ( doesn't load page from the WWW,hence saves a lot of time+some bandwidth )
+	Its fairly simple!
+
+* First look at the original geeksforgeeks interface - No organised questions! 
+Now go to a question link. Done with the question? Mark is as "Done"!. Want to rank it or prioritize for solving later? Set the "Priority level" - use and color from available three color scheme!
+
+	![Done](http://i.imgur.com/Kdh6uEQ.gif)
+
+	![Prioritize](http://i.imgur.com/STqIlst.gif)
+
+* Voila!
+
+	![After](http://i.imgur.com/D1P2ZdY.png)
 
 
