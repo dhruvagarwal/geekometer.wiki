@@ -1,3 +1,3 @@
 ##Geekometer
 ----------------------------------------------------------------------------------------------------------
-![Geekometer](http://i.imgur.com/TJEAYpM.jpg)
+![Geekometer](http://i.imgur.com/TJEAYpM.jpg =1280x900)
